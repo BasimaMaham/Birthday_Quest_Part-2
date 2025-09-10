@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unlock Your Surprise <3</title>
+</head>
+<body style="background-color:pink; font-family:Brush Script MT; text-align:center;">
+
+    <div style="margin-top:80px; background-color:#ffe4e9; padding:20px; border-radius:20px; display:inline-block; width:380px;">
+       <h1 style="font-size:40px; margin:10px 0;"> Almost there!</h1>
+       <p style="font-size:24px; margin:10px 0;">Please log in to unlock your surprise!!</p>
+
+       <form onsubmit="return checkLogin()" style="font-size:22px; margin:0;">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" placeholder="Enter username" 
+             style="font-size:20px; padding:8px; border-radius:8px; margin-top:6px; width:80%;"><br>
+            <small style="font-size:18px;">Hint: us</small><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" placeholder="Enter password" 
+             style="font-size:20px; padding:8px; border-radius:8px; margin-top:6px; width:80%;"><br>
+            <small style="font-size:18px;">Hint: Drink that we love</small><br><br>
+
+            <input type="submit" value="Unlock <3" 
+             style="font-size:22px; padding:8px 18px; border-radius:12px; background-color:#ff99aa; color:white; border:none; cursor:pointer;">
+        </form>
+
+        <p id="message" style="font-size:20px; color:red; margin-top:10px;"></p>
+    </div>
+
+  <script>
+    function checkLogin() {
+      var user=document.getElementById("username").value.toLowerCase().trim();
+      var pass=document.getElementById("password").value.toLowerCase().trim();
+
+      if (user==="shone money" && pass==="coffee") {
+        window.location.href="https://drive.google.com/file/d/1mVmnZTRzc7dRH2ynIALZafiAQp3j9AxH/view?usp=sharing"; 
+        return false; // prevent actual form submission
+      } else {
+        document.getElementById("message").innerHTML="Oops! Wrong username or password";
+        return false;
+      }
+    }
+  </script>
+
+</body>
+</html>
+
